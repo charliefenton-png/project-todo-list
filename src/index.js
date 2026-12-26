@@ -10,24 +10,33 @@ function todos(title, details, dueDate) {
   this.dueDate = dueDate;
 }
 
-let myProjects = [
+let myDefaultProject = [
   new todos('Default', 'default text', '11/11/3011'),
 ];
 
+let newProject = [
+  new todos()
+];
 
-function addtodosToProjects(title, details, dueDate) {
+
+function addtodosToDefaultProject(title, details, dueDate) {
   const Todos = new todos(title, details, dueDate);
-  myProjects.push(Todos);
+  myDefaultProject.push(Todos);
   return Todos;
 }
 
-addtodosToProjects('Default Two', 'default text Two', '11/11/3011')
+function addtodosToNewProjects(title, details, dueDate) {
+  const Todos = new todos(title, details, dueDate);
+  newProject.push(Todos);
+  return Todos;
+}
 
 
-function newProject() {
-return new Array(new todos)
-};
 
-newProject('Default Three', 'default text Three', '11/11/3011')
+addtodosToDefaultProject('default three', 'default text three', '01/01/0001')
+addtodosToNewProjects('default four', 'default text four', '02/02/0002')
 
-console.log(myProjects)
+
+console.log(myDefaultProject)
+console.log(newProject)
+
