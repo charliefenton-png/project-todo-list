@@ -2,3 +2,23 @@
 body {
   background-color: rgb(25, 20, 70);
 }
+
+
+.header {
+  border-bottom-color: rgb(205, 151, 50);
+  border-bottom-style: solid;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  
+}
+
+.headerTextOne {
+  color: aliceblue;
+  text-align: center;
+}
+
+.headerTextTwo {
+  color: rgb(205, 151, 50);
+  text-align: center;
+}
