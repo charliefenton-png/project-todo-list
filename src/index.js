@@ -1,4 +1,5 @@
 import "./styles.css";
+/* import checkMArkImg from "/images/check-circle.svg"; */
 
 
 function todos(title, details, dueDate) {
@@ -40,3 +41,8 @@ addtodosToNewProjects('default four', 'default text four', '02/02/0002')
 console.log(myDefaultProject)
 console.log(newProject)
 
+
+ /* const img = document.createElement("img");
+  img.src = checkMArkImg;
+  img.alt = "A checkmark";
+  img.width = 30; */
