@@ -32,3 +32,9 @@ position: relative;
 top: 35px;
 right: 3px;
 }
+
+.sidebar {
+  background-color: rgb(12, 9, 36);
+  height: 50px;
+  width: 50px;
+}
