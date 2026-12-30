@@ -47,3 +47,39 @@ right: 3px;
   width: 50px;
   height: 50px;
 }
+
+.allTasks {
+  display: flex;
+}
+
+.todayImg {
+  width: 50px;
+  height: 50px;
+  background-color: red; 
+}
+
+.today {
+  display: flex;
+}
+
+
+.weekImg {
+  width: 50px;
+  height: 50px;
+  background-color: red; 
+}
+
+.nextSevenDays {
+  display: flex;
+}
+
+
+.starImg {
+  width: 50px;
+  height: 50px;
+  background-color: red; 
+}
+
+.important {
+  display: flex;
+}
