@@ -80,3 +80,18 @@ right: 3px;
 .important {
   display: flex;
 }
+
+.homeLine {
+  border-style: solid;
+  border-color: white;
+  border-top-width: 0;
+  border-bottom-width: 0.40px;
+}
+
+
+.projectsLine {
+  border-style: solid;
+  border-color: white;
+  border-top-width: 0;
+  border-bottom-width: 0.40px;
+}
